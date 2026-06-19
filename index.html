@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Dashboard</h2>
+            <ul>
+                <li onclick="showpage('home')">home</li>
+                <li onclick="showpage ('students')">students</li>
+                <li onclick="showpage ('settings')">settings</li>
+                <li onclick="showpage ('logout')">logout</li>
+            </ul>
+        </div>
+        <div class="main">
+            <!--HOME-->
+
+            <div id="home" class="page active">
+                <h1>Welcome to student Dashboard</h1>
+                <div class="cou">
+                    <h2>Hello administrator ✋</h2>
+                    <p>use sidebar to manage students and settings securely</p>
+                    <p>this Dashboard helps track and organize student information easily</p>
+                </div>
+            </div>
+            <!--STUDENTS-->
+
+            <div id="students" class="page">
+                <h1>Student Information Dashboard</h1>
+                <table>
+                    <tr>
+                        <th>photo</th>
+                        <th>Name</th>
+                        <th>ID</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Gender</th>
+                        <th>Edit</th>
+                        <th>Delete</th>
+                    </tr>
+                    <tr>
+                        <td><img src="student1.jpeg" alt=""></td>
+                        <td>Yoonis Abdi</td>
+                        <td>C1250009</td>
+                        <td>Kaaran</td>
+                        <td>Maried</td>
+                        <td>Male</td>
+                        <td><button class="Edit">Edit</button></td>
+                        <td><button class="Delete">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><img src="student2.jpeg" alt=""></td>
+                        <td>Sabrin Abdi</td>
+                        <td>C1250528</td>
+                        <td>Kaaran</td>
+                        <td>Single</td>
+                        <td>Female</td>
+                        <td><button class="Edit">Edit</button></td>
+                        <td><button class="Delete">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><img src="student3.jpeg" alt=""></td>
+                        <td>Hibo Abdi</td>
+                        <td>C125080</td>
+                        <td>Kaaran</td>
+                        <td>Single</td>
+                        <td>Female</td>
+                        <td><button class="Edit">Edit</button></td>
+                        <td><button class="Delete">Delete</button></td>
+                    </tr>
+                </table>
+            </div>
+            <!--SETTINGS-->
+            <div id="settings" class="page">
+
+                <h1>settings</h1>
+                <div class="card">
+                    <h2>profile settings</h2>
+                    <label for="">Username</label><br>
+                    <input type="text" placeholder="enter username"><br><br>
+                    <label for="">Email</label><br>
+                    <input type="email" placeholder="enter your email"><br><br>
+                    <label for="">Passward</label><br>
+                    <input type="password" placeholder="enter passward"><br><br>
+                    <label for="">Theme</label><br>
+                    <select>
+                        <option>dark</option>
+                        <option>light</option>
+                    </select><br><br>
+                    <button class="save">save settings</button>
+                </div>
+            </div>
+            <!--logout-->
+            <div id="logout" class="page">
+                <h1>logout</h1>
+                <div class="content">
+                    <h2>You are now Logged out</h2>
+                    <P>thank you using the student Dashboard click below to return to the homepage or log bac in</P>
+                    <button class="return">Return to Home</button>
+                </div>
+
+            </div>
+        
+        </div>
+    </div>
+    <script>
+        function showpage(pageId){
+            let pages =document.querySelectorAll(".page");
+            pages.forEach(function(page){
+                page.classList.remove("active");
+            });
+            document.getElementById(pageId).classList.add("active");
+
+        }
+    </script>
+</body>
+</html>

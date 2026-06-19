@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+}
+.container{
+    display: flex;
+}
+.sidebar{
+    width: 230px;
+    background: #2c3e50;
+    height: 100vh;
+    color: white;
+    padding: 20px; 
+}
+.sidebar h2{
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+.card label{
+    text-align: left;
+    font-weight: bold;
+    font-size: 15px;
+}
+.card h2{
+    color: darkblue;
+}
+.card input[type="text"],
+input[type="password"],
+input[type="email"],
+select{
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+}
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+.sidebar li{
+    padding: 15px;
+    cursor: pointer;
+}
+.sidebar ul :hover{
+    background: #44444462;
+}
+
+.main{
+    flex: 1;
+    padding: 20px
+}
+h1{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 8px;
+}
+.cou{
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+}
+tr :hover{
+    background: #3da5d932;
+}
+th{
+    background: #3da5d9;
+    padding: 12px;
+    color: white;
+}
+td img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+td{
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.page{
+    display: none;
+}
+.active{
+    display: block;
+}
+input,select{
+    width: 100%;
+    padding: 10px;
+}
+button{
+    padding: 8px 15px ;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+.Edit{
+    background: green;
+    color: white;
+}
+.Delete{
+    background: red;
+    color: white;
+}
+.save{
+    background: #28a745;
+    color: white;
+}
+.content{
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+.return{
+    background: #28a745;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    font-size: 18px;
+}
+.content h2{
+    color: #d93d3d;
+}
